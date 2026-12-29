@@ -1,0 +1,853 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f5efe7">
+  <meta name="description" content="A little collection of memories, moments and things worth keeping.">
+  <title>A Little Piece of Us</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&family=Caveat:wght@500;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+  <div class="page-grain" aria-hidden="true"></div>
+
+  <!-- HEADER AND NAVIGATION -->
+  <header class="site-header">
+
+    <a class="wordmark" href="#top" aria-label="A Little Piece of Us home">
+      <span class="wordmark-mark">♡</span>
+      <span>a little piece of us</span>
+    </a>
+
+    <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+
+    <nav class="main-nav" id="mainNav" aria-label="Main navigation">
+      <a href="#memories">Memories</a>
+      <a href="#little-things">Little things</a>
+      <a href="#timeline">Our timeline</a>
+      <a href="#letter">The letter</a>
+    </nav>
+
+   <div class="music-controls">
+
+  <button class="music-button"
+    id="musicButton"
+    type="button"
+    aria-pressed="false">
+    <span class="music-dot"></span>
+    <span id="musicLabel">Music off</span>
+  </button>
+
+  <button class="music-next-button"
+    id="nextTrackButton"
+    type="button"
+    aria-label="Play next track"
+    title="Next track">
+    ⏭
+  </button>
+
+</div>
+
+<audio id="backgroundMusic" preload="auto"></audio>
+  </header>
+
+  <main id="top">
+
+    <!-- SECTION 1: WELCOME SCREEN -->
+    <section class="hero section-shell" aria-labelledby="heroTitle">
+
+      <div class="hero-copy reveal">
+
+        <p class="eyebrow">
+          <span class="eyebrow-line"></span>
+          A collection of moments
+        </p>
+
+        <h1 id="heroTitle">
+          Some things are<br>
+          <em>worth keeping.</em>
+        </h1>
+
+        <p class="hero-intro">
+          A little place for the memories, the small details,
+          and all the things I never want to take for granted.
+        </p>
+
+        <button class="primary-button" id="beginButton" type="button">
+          Step inside <span aria-hidden="true">↗</span>
+        </button>
+
+        <p class="hero-note">
+          made with care, just for you <span>♡</span>
+        </p>
+
+      </div>
+
+      <div class="hero-art reveal" aria-label="Decorative scrapbook collage">
+
+        <div class="hero-stamp">
+          NO<br>DULL<br>MOMENTS
+        </div>
+
+       <div class="hero-photo photo-large" data-depth="1">
+
+  <img src="assets/images/hero-1.jpg"
+       alt="A favourite memory"
+       class="hero-photo-image">
+
+  <span class="photo-caption">a moment to keep</span>
+
+</div>
+
+        <div class="hero-photo photo-small" data-depth="2">
+
+  <img src="assets/images/hero-2.jpg"
+       alt="Another favourite memory"
+       class="hero-photo-image">
+
+  <span class="photo-caption">Even the little things become memories</span>
+
+</div>
+
+        <span class="scribble scribble-one">WITH YOU</span>
+        <span class="scribble scribble-two">♡</span>
+
+        <span class="hero-sparkle sparkle-one">✳</span>
+        <span class="hero-sparkle sparkle-two">✧</span>
+
+      </div>
+
+      <a class="scroll-cue" href="#memories">
+        <span></span> scroll to explore
+      </a>
+
+    </section>
+
+    <!-- SECTION 2: INTRODUCTION TO MEMORIES -->
+    <section class="intro-strip" id="memories">
+
+      <div class="section-shell intro-strip-inner">
+
+        <p class="eyebrow">01 The scrapbook</p>
+
+        <h2>
+        A Story Made<br>
+          <em>Of Little Things.</em>
+        </h2>
+
+        <p class="section-description">
+        wish I could keep every laugh, every random conversation,
+         every little adventure and every ordinary day that turned into something special. Since I can't, I'll keep the memories here.
+        </p>
+
+      </div>
+
+    </section>
+
+    <!-- SECTION 3: PHOTO SCRAPBOOK -->
+    <section class="memory-gallery section-shell">
+
+      <div class="section-heading reveal">
+
+        <div>
+          <p class="eyebrow">Collected along the way</p>
+
+          <h2>
+            A few pages<br>
+            from <em>our story.</em>
+          </h2>
+        </div>
+
+        <p class="handwritten">
+          the memories<br>
+          live here ↘
+        </p>
+
+      </div>
+<div class="photo-grid">
+
+  <!-- PHOTO 1 -->
+  <article class="gallery-card gallery-card-tall reveal" data-tilt>
+
+    <button class="gallery-image image-one"
+      type="button"
+      data-photo="A favourite moment"
+      aria-label="Open photo: A favourite moment">
+
+      <img src="assets/images/memory-1.jpg"
+           alt="A favourite memory">
+
+      <span class="image-number">01</span>
+
+    </button>
+
+    <div class="gallery-caption">
+      <span>01 — a favourite day</span>
+      <p>Some moments are worth keeping.</p>
+    </div>
+
+  </article>
+
+
+  <!-- PHOTO 2 -->
+  <article class="gallery-card gallery-card-offset reveal" data-tilt>
+
+    <button class="gallery-image image-two"
+      type="button"
+      data-photo="A little adventure"
+      aria-label="Open photo: A little adventure">
+
+      <img src="assets/images/memory-2.jpg"
+           alt="A little adventure together">
+
+      <span class="image-number">02</span>
+
+    </button>
+
+    <div class="gallery-caption">
+      <span>02 — somewhere together</span>
+      <p>making random memories </p>
+    </div>
+
+  </article>
+
+
+  <!-- PHOTO 3 -->
+  <article class="gallery-card reveal" data-tilt>
+
+    <button class="gallery-image image-three"
+      type="button"
+      data-photo="A moment worth remembering"
+      aria-label="Open photo: A moment worth remembering">
+
+      <img src="assets/images/memory-3.jpg"
+           alt="A moment worth remembering">
+
+      <span class="image-number">03</span>
+
+    </button>
+
+    <div class="gallery-caption">
+      <span>03 — one for the album</span>
+      <p>minor moments that add up to something big.</p>
+    </div>
+
+  </article>
+
+</div>
+
+      <p class="gallery-footnote">
+        More memories will find their way onto these pages.
+        <span>✧</span>
+      </p>
+
+      <!-- HIDDEN ENVELOPE 1 -->
+      <button class="hidden-envelope hidden-envelope-rose"
+        type="button"
+        data-note-title="A little secret"
+        data-note-body="Sometimes I go back to certain moments in my head and smile.
+        Not because anything extraordinary happened, but because I got to share them with you. Those little moments mean more to me than you probably know. ♡"
+        aria-label="Open a hidden little note">
+        <span>♡</span>
+      </button>
+
+    </section>
+
+    <!-- SECTION 4: INTERACTIVE MESSAGE CARDS -->
+    <section class="little-things-section" id="little-things">
+
+      <div class="section-shell">
+
+        <div class="section-heading reveal">
+
+          <div>
+            <p class="eyebrow">02 The Little Things</p>
+
+            <h2>
+              Things I hope<br>
+              you <em>always know.</em>
+            </h2>
+          </div>
+
+          <p class="section-description narrow">
+            A few thoughts, tucked away like notes in the pages
+            of a scrapbook. Turn a card over.
+          </p>
+
+        </div>
+
+        <div class="reason-grid">
+
+          <button class="reason-card reveal" type="button" aria-pressed="false">
+            <span class="card-front">
+              <span class="card-index">NOTE 01</span>
+              <span class="card-symbol">♡</span>
+              <strong>The way you make me smile</strong>
+              <small>tap to turn</small>
+            </span>
+            <span class="card-back">
+              <span class="card-index">A LITTLE REMINDER</span>
+              <strong>Even on an ordinary day, you have a way of making things feel a little brighter. Never underestimate how much that means.</strong>
+              <small>tap to turn back</small>
+            </span>
+          </button>
+
+          <button class="reason-card reveal" type="button" aria-pressed="false">
+            <span class="card-front">
+              <span class="card-index">NOTE 02</span>
+              <span class="card-symbol">✳</span>
+              <strong>Something I admire</strong>
+              <small>tap to turn</small>
+            </span>
+            <span class="card-back">
+              <span class="card-index">A LITTLE REMINDER</span>
+              <strong>I admire the person you are, the little details that make you different, and the way you keep being yourself.</strong>
+              <small>tap to turn back</small>
+            </span>
+          </button>
+
+          <button class="reason-card reveal" type="button" aria-pressed="false">
+            <span class="card-front">
+              <span class="card-index">NOTE 03</span>
+              <span class="card-symbol">✧</span>
+              <strong>A moment I replay</strong>
+              <small>tap to turn</small>
+            </span>
+            <span class="card-back">
+              <span class="card-index">A LITTLE REMINDER</span>
+              <strong>Imagine if you had ignored me in that elevator. We'd probably have gone about our days without knowing what we were missing. But you didn't, and somehow that little encounter became a story of its own. It's one of those moments I'd happily replay.</strong>
+              <small>tap to turn back</small>
+            </span>
+          </button>
+
+        </div>
+
+      </div>
+
+      <!-- HIDDEN ENVELOPE 2 -->
+      <button class="hidden-envelope hidden-envelope-gold"
+        type="button"
+        data-note-title="A warmth I cant explain"
+        data-note-body="I don't think you realise how warm you make me feel. Sometimes it's just hearing from you, having a random conversation or sharing a little moment. Even when we're on calls and neither of us has much to say, I still feel that warmth just knowing you're there. Somehow, you make an ordinary day feel better without even trying. I hope you never underestimate that. ♡"
+        aria-label="Open another hidden little note">
+        <span>✉</span>
+      </button>
+
+    </section>
+
+   
+<!-- SECTION 5: MEMORY TIMELINE -->
+<section class="timeline-section section-shell" id="timeline">
+
+  <div class="section-heading reveal">
+
+    <div>
+      <p class="eyebrow">03 Our Timeline</p>
+
+      <h2>
+        Little chapters<br>
+        of <em>us.</em>
+      </h2>
+    </div>
+
+    <p class="handwritten">
+      one memory<br>
+      at a time ♡
+    </p>
+
+  </div>
+
+  <div class="timeline">
+
+    <!-- CHAPTER 1 -->
+    <article class="timeline-item reveal">
+
+      <div class="timeline-marker">01</div>
+
+      <div class="timeline-content">
+        <p class="eyebrow">WHERE IT ALL BEGAN </p>
+        <h3>The beginning of us</h3>
+        <p>
+        We met in an elevator, and all I wanted was that red tie from you. Little did I know that a simple request would turn into a conversation, and that conversation into a friendship we found so quickly. 
+        Funny how time brought us to that moment,
+         and how one little red tie became part of where our story began. ♡
+        </p>
+      </div>
+
+      <div class="chapter-media">
+
+        <div class="chapter-feature-row">
+
+          <figure class="chapter-main-photo">
+            <img src="assets/images/chapter-1-1.jpg"
+                 alt="Where our story began">
+          </figure>
+
+          <figure class="chapter-video">
+          <video controls autoplay muted loop playsinline preload="auto">
+              <source src="assets/videos/chapter-1.mp4" type="video/mp4">
+              Your browser does not support this video.
+            </video>
+            <figcaption>the beginning, in little moments</figcaption>
+          </figure>
+
+        </div>
+
+        <div class="chapter-extra-photos">
+
+          <figure class="chapter-extra-photo">
+            <img src="assets/images/chapter-1-2.jpg"
+                 alt="Another memory from our beginning">
+          </figure>
+
+          <figure class="chapter-extra-photo">
+            <img src="assets/images/chapter-1-3.jpg"
+                 alt="A little memory from our early days">
+          </figure>
+
+        </div>
+
+      </div>
+
+    </article>
+
+
+    <!-- CHAPTER 2 -->
+    <article class="timeline-item timeline-item-reverse reveal">
+
+      <div class="timeline-marker">02</div>
+
+      <div class="timeline-content">
+        <p class="eyebrow">THE MOMENTS WE MADE </p>
+        <h3>Somewhere along the way</h3>
+        <p>
+          The random conversations, the laughter, the
+          unexpected adventures and the ordinary days
+          that became special. These are the moments
+          that make our story ours.
+        </p>
+      </div>
+
+      <div class="chapter-media">
+
+        <div class="chapter-feature-row">
+
+          <figure class="chapter-main-photo">
+            <img src="assets/images/chapter-2-1.jpg"
+                 alt="A favourite memory together">
+          </figure>
+
+          <figure class="chapter-video">
+          <video controls autoplay muted loop playsinline preload="auto">
+              <source src="assets/videos/chapter-2.mp4" type="video/mp4">
+              Your browser does not support this video.
+            </video>
+            <figcaption>moments worth replaying</figcaption>
+          </figure>
+
+        </div>
+
+        <div class="chapter-extra-photos">
+
+          <figure class="chapter-extra-photo">
+            <img src="assets/images/chapter-2-2.jpg"
+                 alt="Another favourite experience">
+          </figure>
+
+          <figure class="chapter-extra-photo">
+            <img src="assets/images/chapter-2-3.jpg"
+                 alt="A little moment worth remembering">
+          </figure>
+
+        </div>
+
+      </div>
+
+    </article>
+
+
+    <!-- CHAPTER 3 -->
+    <article class="timeline-item reveal">
+
+      <div class="timeline-marker">03</div>
+
+      <div class="timeline-content">
+        <p class="eyebrow">THE STORY CONTINUES · TODAY</p>
+        <h3>Still becoming our story</h3>
+        <p>
+          We haven't made all our memories yet. There are
+          still places to discover, things to experience
+          and countless little moments waiting for us.
+          This chapter is still being written.
+        </p>
+      </div>
+
+      <div class="chapter-media">
+
+        <div class="chapter-feature-row">
+
+          <figure class="chapter-main-photo">
+            <img src="assets/images/chapter-3-1.jpg"
+                 alt="A recent memory together">
+          </figure>
+
+          <figure class="chapter-video">
+          <video controls autoplay muted loop playsinline preload="auto">
+              <source src="assets/videos/chapter-3.mp4" type="video/mp4">
+              Your browser does not support this video.
+            </video>
+            <figcaption>more memories to come</figcaption>
+          </figure>
+
+        </div>
+
+        <div class="chapter-extra-photos">
+
+          <figure class="chapter-extra-photo">
+            <img src="assets/images/chapter-3-2.jpg"
+                 alt="Another recent memory">
+          </figure>
+
+          <figure class="chapter-extra-photo">
+            <img src="assets/images/chapter-3-3.jpg"
+                 alt="A memory from our continuing story">
+          </figure>
+
+        </div>
+
+      </div>
+
+    </article>
+
+  </div>
+
+
+  <!-- HIDDEN ENVELOPE 3 -->
+  <button class="hidden-envelope hidden-envelope-pink"
+    type="button"
+    data-note-title="A note from this chapter"
+    data-note-body="Every chapter has its own little moments. I wonder which ones we'll remember most when we look back. ♡"
+    aria-label="Open a hidden timeline note">
+    <span>♡</span>
+  </button>
+
+</section>
+```
+
+
+    <!-- SECTION 6: RANDOM MEMORY SURPRISE -->
+    <section class="forgotten-section">
+
+      <div class="section-shell forgotten-inner reveal">
+
+        <p class="eyebrow">a small unexpected thing</p>
+
+        <h2>
+          There are some moments<br>
+          I hope you <em>never forget.</em>
+        </h2>
+
+        <p>
+          Open a little note. You never know which memory might find you.
+        </p>
+
+        <button class="outline-button" id="memoryButton" type="button">
+          Find a little memory <span>↗</span>
+        </button>
+
+        <div class="memory-result" id="memoryResult" hidden>
+
+          <!-- THE TEXT BUBBLE -->
+          <div class="memory-reveal" id="memoryReveal" aria-live="polite"></div>
+
+          <!-- THE PHOTO BESIDE THE TEXT -->
+          <figure class="memory-photo" id="memoryPhoto" hidden>
+            <img id="memoryPhotoImage" src="" alt="A little memory">
+          </figure>
+
+        </div>
+
+      </div>
+
+      <!-- HIDDEN ENVELOPE 4 -->
+      <button class="hidden-envelope hidden-envelope-cream"
+        type="button"
+        data-note-title="Just because"
+        data-note-body="No special occasion is needed to remind someone that they matter.you will always be important to me as iam to you. la sivyo nikuwekana tu  kwa chupa ♡"
+        aria-label="Open a hidden surprise note">
+        <span>✉</span>
+      </button>
+
+    </section>
+
+  
+    <!-- SECTION 7: PERSONAL LETTERS -->
+    <section class="letter-section section-shell" id="letter">
+
+      <div class="letter-copy reveal">
+
+        <p class="eyebrow">04 Something From Me</p>
+
+        <h2>
+          One thing I<br>
+          wanted to <em>tell you.</em>
+        </h2>
+
+        <p>
+          Some words deserve their own little moment.
+          This one is yours.
+        </p>
+
+        <button class="primary-button" id="openLetterButton" type="button">
+          Open the letter <span>♡</span>
+        </button>
+
+      </div>
+
+      <!-- ORIGINAL MAIN ENVELOPE -->
+      <div class="envelope-wrap reveal">
+
+        <button class="envelope" id="envelopeButton" type="button" aria-label="Open the main letter">
+
+          <span class="envelope-letter">
+            <span>For you,</span>
+            <b>a little note</b>
+          </span>
+
+          <span class="envelope-back"></span>
+          <span class="envelope-flap"></span>
+          <span class="envelope-front"></span>
+
+          <span class="envelope-seal">♡</span>
+
+        </button>
+
+      </div>
+
+      <!-- THE FOUR LETTERS -->
+      <div class="letter-collection reveal">
+
+        <p class="eyebrow">A LITTLE COLLECTION</p>
+
+        <h3>Open when...</h3>
+
+        <p class="letter-collection-intro">
+          Four little letters, each waiting for the right moment.
+        </p>
+
+        <div class="letter-stack">
+
+          <button class="letter-stack-item letter-stack-one"
+            type="button"
+            data-letter-title="Open when you miss me"
+            data-letter-body="If you're reading this, I hope you know that distance doesn't make the little things we share any less meaningful. Think of a moment that made you smile, a conversation we had, or something small that reminded you of us. Those moments are still yours to keep. And whenever we get to make new memories, I hope we make plenty more. ♡">
+            <span class="letter-stack-number">01</span>
+            <span class="letter-stack-title">Open when you miss me</span>
+            <span class="letter-stack-symbol">♡</span>
+          </button>
+
+          <button class="letter-stack-item letter-stack-two"
+            type="button"
+            data-letter-title="Open when you need encouragement"
+            data-letter-body="♡
+
+We've come a long way from a simple meeting, and there's still so much ahead of us. 
+I know not every day will be easy, but I hope we never lose the courage to choose each other,
+ understand one another and keep growing together. And whenever life feels overwhelming, I hope you remember just how much potential you carry. You don't have to figure everything out today; take it one step at a time and never overlook how far you've come. I believe in you, in everything you're working towards and in the beautiful story we're still writing. 
+I'll always be cheering you on, through every chapter.  ✧">
+            <span class="letter-stack-number">02</span>
+            <span class="letter-stack-title">Open when you need encouragement</span>
+            <span class="letter-stack-symbol">✳</span>
+          </button>
+
+          <button class="letter-stack-item letter-stack-three"
+            type="button"
+            data-letter-title="Open when you need a laugh"
+            data-letter-body="This is your official reminder that not every day needs to be serious. Think of one of our funniest moments, one of those random conversations that made absolutely no sense, or something silly that still makes you laugh. If this letter has made you smile even a little, then it has done its job.hio na isipo kuchekesha nakuweka kwa chupa fr ✿">
+            <span class="letter-stack-number">03</span>
+            <span class="letter-stack-title">Open when you need a laugh</span>
+            <span class="letter-stack-symbol">☀</span>
+          </button>
+
+          <button class="letter-stack-item letter-stack-four"
+            type="button"
+            data-letter-title="Open when you need a reminder"
+            data-letter-body="Here's a reminder worth keeping: you matter, you are appreciated, and you never have to earn the right to be valued. I appreciate the person you are, the little details that make you who you are, and all the moments that make our story ours. Never forget that I love you. ♡">
+            <span class="letter-stack-number">04</span>
+            <span class="letter-stack-title">Open when you need a reminder</span>
+            <span class="letter-stack-symbol">✧</span>
+          </button>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+   
+    <!-- SECTION 8: THE FINAL ENDING -->
+    <section class="finale-section" id="finalPage">
+
+      <div class="finale-inner reveal">
+
+        <span class="finale-heart">♡</span>
+
+        <p class="eyebrow">
+          and, if you remember one thing...
+        </p>
+
+        <h2>
+          You make the little<br>
+          things <em>mean a lot.</em>
+        </h2>
+
+        <p class="finale-note">
+          With all my heart, always.
+        </p>
+
+        <!-- FUTURE PHOTO SPACE -->
+        <div class="future-photo-frame" aria-label="Space reserved for a future photograph">
+
+          <div class="future-photo-placeholder">
+            <span class="future-photo-symbol">✧</span>
+            <span>A picture we'll add someday</span>
+            <small>OUR NEXT MEMORY</small>
+          </div>
+
+        </div>
+
+        <!-- REVEAL MESSAGE -->
+        <button class="more-to-come-button"
+          id="moreToComeButton"
+          type="button"
+          aria-expanded="false"
+          aria-controls="moreToComeMessage">
+          There's something else... <span>♡</span>
+        </button>
+
+        <p class="more-to-come-message"
+          id="moreToComeMessage"
+          hidden>
+          The best part is that our story isn't finished.
+          There are still new places to discover, new memories to make,
+          and little moments we haven't even imagined yet.
+          This space is waiting for one of them. ♡
+        </p>
+
+        <span class="finale-flourish">
+          the end of this page, not the story ✳
+        </span>
+        <span class="finale-signature">♡ N.K.P ♡</span>
+
+      </div>
+
+      <!-- HIDDEN ENVELOPE 5 -->
+      <button class="hidden-envelope hidden-envelope-wine"
+        type="button"
+        data-note-title="Before you go"
+        data-note-body="This may be the last page of this little collection for now, but there are still plenty of memories waiting to be made. ♡"
+        aria-label="Open one last hidden note">
+        <span>♡</span>
+      </button>
+
+    </section>
+
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+
+    <span>a little piece of us</span>
+
+    <span>made with care <b>♡</b></span>
+
+    <a href="#top">back to the beginning ↑</a>
+
+  </footer>
+
+  <!-- PHOTO POPUP -->
+  <div class="lightbox"
+    id="lightbox"
+    role="dialog"
+    aria-modal="true"
+    aria-label="Photo viewer"
+    hidden>
+
+    <button class="lightbox-close"
+      id="lightboxClose"
+      type="button"
+      aria-label="Close photo">×</button>
+
+    <div class="lightbox-content">
+
+      <p id="lightboxCaption">A favourite moment</p>
+
+      <span>
+        Replace this placeholder with one of your photographs.
+      </span>
+
+    </div>
+
+  </div>
+
+  <!-- PERSONAL LETTER AND HIDDEN NOTE POPUP -->
+  <div class="letter-modal"
+    id="letterModal"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="letterTitle"
+    hidden>
+
+    <button class="modal-close"
+      id="closeLetterButton"
+      type="button"
+      aria-label="Close letter">×</button>
+
+    <article class="letter-paper">
+
+      <p class="letter-date" id="letterDate">A NOTE, JUST FOR YOU</p>
+
+      <h2 id="letterTitle">Dear Mrs.Maweu ,</h2>
+
+      <div id="letterContent">
+
+        <p>This is where your letter begins.</p>
+
+        <p>
+          Write about what this person means to you,
+          the memories you share, the things you appreciate,
+          and the feelings you sometimes find difficult
+          to put into words.
+        </p>
+
+        <p>
+          Make it sound like you.
+          The most meaningful words are the honest ones.
+        </p>
+
+      </div>
+
+      <p class="letter-signoff" id="letterSignoff">
+        With love From Maweu, <span>♡</span>
+      </p>
+
+    </article>
+
+  </div>
+
+  <!-- JAVASCRIPT -->
+  <script src="js/script.js"></script>
+
+</body>
+</html>
